@@ -1,5 +1,7 @@
 # Canopy Keepers
 
+[![CI](https://github.com/shushruth21/canopy-keepers/actions/workflows/ci.yml/badge.svg)](https://github.com/shushruth21/canopy-keepers/actions/workflows/ci.yml)
+
 An educational, offline-first forest restoration game built for a **FIRST LEGO League (FLL)** innovation project. Players rebuild damaged woodland ecosystems, grow native trees across ecological canopy layers, rescue endangered wildlife through habitat restoration, answer cited nature trivia, and learn why biodiversity matters.
 
 ---
